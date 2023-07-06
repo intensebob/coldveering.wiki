@@ -1,0 +1,1 @@
+Competitors in the online third-person shooter known as "[1v1 lol](https://1v1-lol.io/)" use strategic map-building to outmaneuver their opponents. You can strengthen your defenses and gain an edge by constructing ramps, platforms, and walls. The primary mode is a deathmatch, where the winner is the person who is still alive at the end of the match.
